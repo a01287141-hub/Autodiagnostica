@@ -80,7 +80,7 @@ void cargaArchivoMultiEscalar(Complejo arrr[], double multi){
 
 
     
-    cout<<"Ya multiplicados por "<<num << endl;
+    cout<<"Ya multiplicados por "<<multi << endl;
     //Imorime a pantalla los elementos del arreglo ya multiplicados (llama a la función que ya tienes para imprimir)
 }
 
